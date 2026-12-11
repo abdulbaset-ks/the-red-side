@@ -1,6 +1,6 @@
 # The Red Side
 
-A curated index of established, maintained red team tooling: reconnaissance, web and application testing, exploitation, Active Directory, credential attacks, pivoting, cloud and Kubernetes, mobile and reverse engineering, command and control, reporting, and detection validation.
+A curated index of established red team tooling, with archived and stale projects marked as such: reconnaissance, web and application testing, exploitation, Active Directory, credential attacks, pivoting, cloud and Kubernetes, mobile and reverse engineering, command and control, reporting, and detection validation.
 
 Every entry links to the upstream project. This repo does not host, fork, or redistribute any tool. Each project's license and terms apply to that project.
 
@@ -48,7 +48,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 | [BishopFox/sliver](https://github.com/BishopFox/sliver) | Cross-platform adversary emulation and C2 framework | GPL-3.0 | Active |
 | [BC-SECURITY/Empire](https://github.com/BC-SECURITY/Empire) | Post-exploitation and adversary emulation framework (community-maintained) | BSD-3-Clause | Active |
 | [its-a-feature/Mythic](https://github.com/its-a-feature/Mythic) | Collaborative, multi-platform red team C2 framework | [See LICENSE](https://github.com/its-a-feature/Mythic/blob/HEAD/LICENSE) | Active |
-| [Ne0nd0g/merlin](https://github.com/Ne0nd0g/merlin) | Cross-platform HTTP/2 C2 server and agent written in Go | GPL-3.0 | Active |
+| [Ne0nd0g/merlin](https://github.com/Ne0nd0g/merlin) | Cross-platform post-exploitation C2 server and agent written in Go | GPL-3.0 | Active |
 | [nettitude/PoshC2](https://github.com/nettitude/PoshC2) | Proxy-aware C2 framework for post-exploitation and lateral movement | BSD-3-Clause | Active |
 | [Adaptix-Framework/AdaptixC2](https://github.com/Adaptix-Framework/AdaptixC2) | Extensible post-exploitation and adversary emulation framework for authorized penetration testing | GPL-3.0 | Active |
 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | Exploit development and testing framework | [See LICENSE](https://github.com/rapid7/metasploit-framework/blob/HEAD/LICENSE) | Active |

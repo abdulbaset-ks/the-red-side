@@ -217,7 +217,7 @@ ATT&CK: [Execution (TA0002)](https://attack.mitre.org/tactics/TA0002/) and [Comm
 - **Sliver**: command-and-control framework for adversary emulation, with implants, sessions, and listeners.
 - **Empire**: post-exploitation framework with agents and modules.
 - **Mythic**: a collaborative red team C2 framework with agents for multiple platforms.
-- **Merlin**: a cross-platform C2 server and agent that communicates over HTTP/2, written in Go.
+- **Merlin**: a cross-platform post-exploitation C2 server and agent written in Go, with several agent protocols including HTTP/2.
 - **PoshC2**: a proxy-aware C2 framework for post-exploitation and lateral movement.
 - **AdaptixC2**: an extensible post-exploitation and adversary emulation framework for authorized testing, with a Go server and a cross-platform Qt client.
 - **MailSniper**: searches Exchange mailboxes during authorized post-compromise testing. Search only the mailboxes in scope, and log every search.

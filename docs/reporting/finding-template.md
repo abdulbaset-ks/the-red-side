@@ -52,6 +52,6 @@ Use the CVSS score as a starting point, then adjust for the client's context. Ex
 | 7.0 – 8.9 | High |
 | 4.0 – 6.9 | Medium |
 | 0.1 – 3.9 | Low |
-| 0.0 | Informational |
+| 0.0 | None (report as Informational) |
 
 The CVSS 3.1 calculator and specification are at <https://www.first.org/cvss/calculator/3.1> and <https://www.first.org/cvss/specification-document>.
