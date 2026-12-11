@@ -17,6 +17,7 @@ Practice on systems you own, in an isolated network, with no route to the intern
 | DVWA | Classic web vulnerabilities at adjustable difficulty | <https://github.com/digininja/DVWA> |
 | WebGoat | Guided web application lessons | <https://github.com/WebGoat/WebGoat> |
 | GOAD (Game of Active Directory) | A multi-host Active Directory lab with several attack paths | <https://github.com/Orange-Cyberdefense/GOAD> |
+| Vulhub | Reproducible Docker Compose environments for many known, published vulnerabilities | <https://github.com/vulhub/vulhub> |
 
 GOAD builds a deliberately vulnerable Windows domain. Deploy it only on a dedicated, isolated hypervisor, and read its documentation before you start.
 

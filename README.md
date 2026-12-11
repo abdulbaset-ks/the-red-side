@@ -1,6 +1,6 @@
 # The Red Side
 
-A curated index of established, maintained red team tooling: adversary emulation, Active Directory, network and web testing, post-exploitation, living-off-the-land references, and detection mapping.
+A curated index of established, maintained red team tooling: reconnaissance, web and application testing, exploitation, Active Directory, credential attacks, pivoting, cloud and Kubernetes, mobile and reverse engineering, command and control, reporting, and detection validation.
 
 Every entry links to the upstream project. This repo does not host, fork, or redistribute any tool. Each project's license and terms apply to that project.
 
@@ -35,6 +35,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 ## Read first: authorization and ethics
 
 - Use these tools only against systems you own or have **written authorization** to test. Keep a signed scope, rules of engagement, and a point of contact for every engagement.
+- Credential, password, and command-and-control tools (for example hashcat, kerbrute, and Mythic) need explicit authorization for each target and each credential set. Respect the lockout thresholds in your rules of engagement.
 - Many of these tools are dual-use. Learn them in a lab (your own VMs, or a CTF or training platform) before using them on any client system.
 - If you find a vulnerability in a system you don't own, report it through that owner's disclosure process.
 - Check each project's license before reusing its code in your own work.
@@ -46,6 +47,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 | [apache/caldera](https://github.com/apache/caldera) | Automated adversary emulation platform (MITRE) | Apache-2.0 | Active |
 | [BishopFox/sliver](https://github.com/BishopFox/sliver) | Cross-platform adversary emulation and C2 framework | GPL-3.0 | Active |
 | [BC-SECURITY/Empire](https://github.com/BC-SECURITY/Empire) | Post-exploitation and adversary emulation framework (community-maintained) | BSD-3-Clause | Active |
+| [its-a-feature/Mythic](https://github.com/its-a-feature/Mythic) | Collaborative, multi-platform red team C2 framework | See LICENSE | Active |
 | [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | Exploit development and testing framework | See LICENSE | Active |
 
 ## Atomic testing and detection mapping
@@ -55,22 +57,44 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 | [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) | Small, portable tests mapped to MITRE ATT&CK, for validating detections | MIT | Active |
 | [mitre-attack/attack-navigator](https://github.com/mitre-attack/attack-navigator) | Navigate and annotate ATT&CK matrices | Apache-2.0 | Active |
 
+## Reconnaissance and attack surface
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [nmap/nmap](https://github.com/nmap/nmap) | Network discovery and security auditing | See LICENSE | Active |
+| [projectdiscovery/subfinder](https://github.com/projectdiscovery/subfinder) | Passive subdomain enumeration | MIT | Active |
+| [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | HTTP probing: status, titles, and technologies across many hosts | MIT | Active |
+| [projectdiscovery/naabu](https://github.com/projectdiscovery/naabu) | Fast port scanner | MIT | Active |
+| [bee-san/RustScan](https://github.com/bee-san/RustScan) | Fast port scanner that can pass open ports to nmap | GPL-3.0 | Active |
+| [owasp-amass/amass](https://github.com/owasp-amass/amass) | Attack surface mapping and asset discovery | See LICENSE | Active |
+| [laramies/theHarvester](https://github.com/laramies/theHarvester) | OSINT: emails, subdomains, and names from public sources | GPL-2.0 | Active |
+| [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Finds usernames across social networks | MIT | Active |
+| [smicallef/spiderfoot](https://github.com/smicallef/spiderfoot) | OSINT automation for mapping an attack surface | MIT | Last pushed 2026-04 |
+
 ## Active Directory and Windows
 
 | Project | What it is | License | Status |
 |---|---|---|---|
 | [SpecterOps/BloodHound](https://github.com/SpecterOps/BloodHound) | Maps Active Directory attack paths | Apache-2.0 | Active |
+| [dirkjanm/BloodHound.py](https://github.com/dirkjanm/BloodHound.py) | Python ingestor that collects data for BloodHound | MIT | Active |
 | [fortra/impacket](https://github.com/fortra/impacket) | Python classes for network protocols (SMB, Kerberos, LDAP, and more) | See LICENSE | Active |
 | [Pennyw0rth/NetExec](https://github.com/Pennyw0rth/NetExec) | Network service exploitation tool (successor to CrackMapExec) | BSD-2-Clause | Active |
 | [GhostPack/Rubeus](https://github.com/GhostPack/Rubeus) | Kerberos abuse toolkit (C#) | See LICENSE | Active |
+| [dirkjanm/krbrelayx](https://github.com/dirkjanm/krbrelayx) | Kerberos relaying and unconstrained delegation abuse | MIT | Active |
+| [ly4k/Certipy](https://github.com/ly4k/Certipy) | Active Directory Certificate Services enumeration and abuse | MIT | Active |
+| [GhostPack/Certify](https://github.com/GhostPack/Certify) | Active Directory Certificate Services enumeration and abuse (C#) | See LICENSE | Active |
 | [GhostPack/SharpUp](https://github.com/GhostPack/SharpUp) | C# port of PowerUp privilege-escalation checks | See LICENSE | Last pushed 2024-02; verify behavior on current Windows |
+| [SnaffCon/Snaffler](https://github.com/SnaffCon/Snaffler) | Finds credentials and sensitive files on accessible SMB shares | GPL-3.0 | Active |
 | [SpiderLabs/Responder](https://github.com/SpiderLabs/Responder) | LLMNR, NBT-NS, and mDNS poisoner | GPL-3.0 | **Archived** (last pushed 2020). Reference only |
 
-## Network and reconnaissance
+## Credentials and password attacks
 
 | Project | What it is | License | Status |
 |---|---|---|---|
-| [nmap/nmap](https://github.com/nmap/nmap) | Network discovery and security auditing | See LICENSE | Active |
+| [hashcat/hashcat](https://github.com/hashcat/hashcat) | GPU-accelerated offline password recovery | No license detected by GitHub; check the repo | Active |
+| [openwall/john](https://github.com/openwall/john) | Offline password cracker (jumbo edition) | See LICENSE | Active |
+| [ropnop/kerbrute](https://github.com/ropnop/kerbrute) | Kerberos user enumeration and password guessing | Apache-2.0 | Last pushed 2024-08 |
+| [digininja/CeWL](https://github.com/digininja/CeWL) | Builds custom wordlists from website content | No license detected by GitHub; check the repo | Active |
 
 ## Privilege escalation and post-exploitation
 
@@ -78,6 +102,25 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 |---|---|---|---|
 | [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | linPEAS and winPEAS privilege-escalation checks | See LICENSE | Active |
 | [DominicBreuker/pspy](https://github.com/DominicBreuker/pspy) | Monitor Linux processes without root | GPL-3.0 | Last pushed 2026-03 |
+| [GhostPack/Seatbelt](https://github.com/GhostPack/Seatbelt) | Host security survey checks (C#) | See LICENSE | Last pushed 2025-01 |
+| [dafthack/MailSniper](https://github.com/dafthack/MailSniper) | Searches Exchange mailboxes during authorized post-compromise testing | MIT | Active |
+
+## Pivoting and tunneling
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [nicocha30/ligolo-ng](https://github.com/nicocha30/ligolo-ng) | Tunneling and pivoting over a TUN interface | GPL-3.0 | Active |
+| [jpillora/chisel](https://github.com/jpillora/chisel) | Fast TCP/UDP tunnel over HTTP | MIT | Active |
+| [rofl0r/proxychains-ng](https://github.com/rofl0r/proxychains-ng) | Routes TCP connections through SOCKS or HTTP proxies | GPL-2.0 | Active |
+
+## Cloud and Kubernetes
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [RhinoSecurityLabs/pacu](https://github.com/RhinoSecurityLabs/pacu) | AWS exploitation framework | BSD-3-Clause | Active |
+| [BishopFox/cloudfox](https://github.com/BishopFox/cloudfox) | Cloud attack surface enumeration | MIT | Active |
+| [inguardians/peirates](https://github.com/inguardians/peirates) | Kubernetes penetration testing | GPL-2.0 | Active |
+| [nccgroup/ScoutSuite](https://github.com/nccgroup/ScoutSuite) | Multi-cloud security auditing | GPL-2.0 | Last pushed 2025-09 |
 
 ## Living off the land references
 
@@ -92,9 +135,43 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 |---|---|---|---|
 | [OWASP/wstg](https://github.com/OWASP/wstg) | OWASP Web Security Testing Guide | CC-BY-SA-4.0 | Active |
 | [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Payload and bypass reference for web and application testing | MIT | Active |
-| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection detection and exploitation | See LICENSE | Active |
+| [projectdiscovery/katana](https://github.com/projectdiscovery/katana) | Crawling and spidering framework | MIT | Active |
 | [ffuf/ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer | MIT | Active |
+| [epi052/feroxbuster](https://github.com/epi052/feroxbuster) | Recursive content discovery | MIT | Active |
+| [OJ/gobuster](https://github.com/OJ/gobuster) | Directory, DNS, and virtual host brute forcing | Apache-2.0 | Active |
+| [s0md3v/Arjun](https://github.com/s0md3v/Arjun) | HTTP parameter discovery | AGPL-3.0 | Last pushed 2025-02 |
+| [hakluke/hakrawler](https://github.com/hakluke/hakrawler) | Web crawler for endpoints and assets | GPL-3.0 | Active |
+| [assetnote/kiterunner](https://github.com/assetnote/kiterunner) | Contextual API endpoint discovery | AGPL-3.0 | Active |
 | [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | YAML-template vulnerability scanner | MIT | Active |
+| [zaproxy/zaproxy](https://github.com/zaproxy/zaproxy) | OWASP ZAP: intercepting proxy and web application scanner | Apache-2.0 | Active |
+| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | Interactive intercepting HTTP(S) proxy | MIT | Active |
+| [sullo/nikto](https://github.com/sullo/nikto) | Web server scanner (noisy; use with approval) | See LICENSE | Active |
+| [wpscanteam/wpscan](https://github.com/wpscanteam/wpscan) | WordPress vulnerability scanner | See LICENSE | Active |
+| [commixproject/commix](https://github.com/commixproject/commix) | OS command injection detection and exploitation | See LICENSE | Active |
+| [ticarpi/jwt_tool](https://github.com/ticarpi/jwt_tool) | Testing, tampering with, and cracking JSON Web Tokens | GPL-3.0 | Last pushed 2025-05 |
+| [hahwul/dalfox](https://github.com/hahwul/dalfox) | XSS scanner and parameter analysis | MIT | Active |
+| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection detection and exploitation | See LICENSE | Active |
+
+## Wireless
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [aircrack-ng/aircrack-ng](https://github.com/aircrack-ng/aircrack-ng) | Wi-Fi security auditing tools | GPL-2.0 | Active |
+
+## Mobile and reverse engineering
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [frida/frida](https://github.com/frida/frida) | Dynamic instrumentation toolkit | See LICENSE | Active |
+| [NationalSecurityAgency/ghidra](https://github.com/NationalSecurityAgency/ghidra) | Software reverse engineering framework | Apache-2.0 | Active |
+| [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | Mobile app static and dynamic analysis (Android, iOS, Windows) | GPL-3.0 | Active |
+
+## Reporting and engagement management
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [GhostManager/Ghostwriter](https://github.com/GhostManager/Ghostwriter) | Engagement management and report generation (SpecterOps) | BSD-3-Clause | Active |
+| [Syslifters/sysreptor](https://github.com/Syslifters/sysreptor) | Penetration testing reporting platform | See LICENSE | Active |
 
 ## Wordlists and knowledge bases
 
@@ -102,6 +179,18 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 |---|---|---|---|
 | [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | Wordlists for fuzzing, credentials, and more | MIT | Active |
 | [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) | Pentesting techniques wiki | No license file; reference only | Active |
+
+## Practice environments
+
+Practice only on systems you own or on platforms built for it. The [lab guide](docs/labs.md) covers isolation and setup.
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [juice-shop/juice-shop](https://github.com/juice-shop/juice-shop) | OWASP Juice Shop: intentionally insecure web application with a scoreboard | MIT | Active |
+| [digininja/DVWA](https://github.com/digininja/DVWA) | Damn Vulnerable Web Application | GPL-3.0 | Active |
+| [WebGoat/WebGoat](https://github.com/WebGoat/WebGoat) | Intentionally insecure application with guided lessons | See LICENSE | Active |
+| [Orange-Cyberdefense/GOAD](https://github.com/Orange-Cyberdefense/GOAD) | Game of Active Directory: multi-host vulnerable AD lab | GPL-3.0 | Active |
+| [vulhub/vulhub](https://github.com/vulhub/vulhub) | Pre-built vulnerable environments as Docker Compose files | MIT | Active |
 
 ## A note on AI pentest agents
 
