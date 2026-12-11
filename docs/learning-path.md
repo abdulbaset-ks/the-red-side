@@ -2,6 +2,8 @@
 
 A suggested order for building red team skills. Each stage lists the concepts to learn first, then the practice to do. Skip stages you already know, but don't skip the practice.
 
+For the tools that fit each phase, see [tool-by-phase.md](tool-by-phase.md).
+
 ## Stage 1: Foundations
 
 **Learn:** TCP/IP, DNS, HTTP and HTTPS, Linux command line, Windows command line and PowerShell basics, how authentication works (passwords, tokens, sessions).

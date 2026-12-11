@@ -27,6 +27,7 @@ Working on an engagement? These templates and guides cover the parts of the job 
 | [Report outline](docs/reporting/report-outline.md) | Structuring an executive summary, findings, and detection observations |
 | [Purple team workflow](docs/purple-team-workflow.md) | Using a test to check whether detections actually fire |
 | [Operator OPSEC](docs/operator-opsec.md) | Protecting client data, credentials, and your own machines |
+| [Which tool for which phase](docs/tool-by-phase.md) | Choosing a tool for the step you're on, from recon to reporting |
 | [Glossary](docs/glossary.md) | Terms used across the repo and in the field |
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a problem.
