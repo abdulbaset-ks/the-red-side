@@ -1,86 +1,95 @@
 # The Red Side
 
-A curated hub of established, maintained red team tooling: adversary emulation, Active Directory, web testing, post-exploitation, living-off-the-land references, and detection-mapping resources.
+A curated index of established, maintained red team tooling: adversary emulation, Active Directory, network and web testing, post-exploitation, living-off-the-land references, and detection mapping.
 
-Every entry links to the upstream project. Nothing here is hosted or redistributed by this repo.
+Every entry links to the upstream project. This repo does not host, fork, or redistribute any tool. Each project's license and terms apply to that project.
+
+## Inclusion criteria
+
+An entry is listed only if it:
+
+- Is publicly available on GitHub and actively maintained, or is a widely used reference that is clearly marked as archived or stale
+- Has a clear license or public project page
+- Is documented as an authorized-use or research tool, and does not advertise evasion of security controls as its main feature
+- Has a track record of use in the security community (stars, maintainers, or published research)
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a problem.
 
 ## Read first: authorization and ethics
 
 - Use these tools only against systems you own or have **written authorization** to test. Keep a signed scope, rules of engagement, and a point of contact for every engagement.
-- Many of these tools are dual-use. Learn them in a lab (for example, your own VMs or a CTF platform) before using them on client systems.
-- Report vulnerabilities you find through the owner's disclosure process.
-- Check each project's license before embedding its code in your own work.
+- Many of these tools are dual-use. Learn them in a lab (your own VMs, or a CTF or training platform) before using them on any client system.
+- If you find a vulnerability in a system you don't own, report it through that owner's disclosure process.
+- Check each project's license before reusing its code in your own work.
 
 ## Adversary emulation and C2 frameworks
 
-| Project | What it is | Notes |
-|---|---|---|
-| [mitre/caldera](https://github.com/mitre/caldera) / [apache/caldera](https://github.com/apache/caldera) | Automated adversary emulation platform | Apache-2.0 (the Apache repo is the maintained upstream) |
-| [BishopFox/sliver](https://github.com/BishopFox/sliver) | Cross-platform adversary emulation / C2 framework | GPL-3.0, actively maintained |
-| [BC-SECURITY/Empire](https://github.com/BC-SECURITY/Empire) | Post-exploitation and adversary emulation framework | BSD-3-Clause, the maintained fork of the original Empire |
-| [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | Exploit development and testing framework | Large, widely used, actively maintained |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [apache/caldera](https://github.com/apache/caldera) | Automated adversary emulation platform (MITRE) | Apache-2.0 | Active |
+| [BishopFox/sliver](https://github.com/BishopFox/sliver) | Cross-platform adversary emulation and C2 framework | GPL-3.0 | Active |
+| [BC-SECURITY/Empire](https://github.com/BC-SECURITY/Empire) | Post-exploitation and adversary emulation framework (community-maintained) | BSD-3-Clause | Active |
+| [rapid7/metasploit-framework](https://github.com/rapid7/metasploit-framework) | Exploit development and testing framework | See LICENSE | Active |
 
 ## Atomic testing and detection mapping
 
-| Project | What it is | Notes |
-|---|---|---|
-| [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) | Small, portable tests mapped to MITRE ATT&CK | Run in a lab; use it to validate detections |
-| [mitre-attack/attack-navigator](https://github.com/mitre-attack/attack-navigator) | ATT&CK matrix navigation and annotation | Apache-2.0 |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [redcanaryco/atomic-red-team](https://github.com/redcanaryco/atomic-red-team) | Small, portable tests mapped to MITRE ATT&CK, for validating detections | MIT | Active |
+| [mitre-attack/attack-navigator](https://github.com/mitre-attack/attack-navigator) | Navigate and annotate ATT&CK matrices | Apache-2.0 | Active |
 
 ## Active Directory and Windows
 
-| Project | What it is | Notes |
-|---|---|---|
-| [SpecterOps/BloodHound-Legacy](https://github.com/SpecterOps/BloodHound-Legacy) | AD attack-path mapping | GPL-3.0. The current BloodHound product is maintained by SpecterOps under a different repo; check their site |
-| [fortra/impacket](https://github.com/fortra/impacket) | Python classes for network protocols (SMB, Kerberos, LDAP, and more) | Actively maintained. License is Apache-style, check the repo file |
-| [GhostPack/Rubeus](https://github.com/GhostPack/Rubeus) | Kerberos abuse toolkit (C#) | Actively maintained |
-| [GhostPack/SharpUp](https://github.com/GhostPack/SharpUp) | C# port of PowerUp privilege-escalation checks | Last pushed 2024-02, so verify it still works on current Windows |
-| [SpiderLabs/Responder](https://github.com/SpiderLabs/Responder) | LLMNR/NBT-NS/mDNS poisoner | **Archived** (last pushed 2020). Reference only |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [SpecterOps/BloodHound](https://github.com/SpecterOps/BloodHound) | Maps Active Directory attack paths | Apache-2.0 | Active |
+| [fortra/impacket](https://github.com/fortra/impacket) | Python classes for network protocols (SMB, Kerberos, LDAP, and more) | See LICENSE | Active |
+| [Pennyw0rth/NetExec](https://github.com/Pennyw0rth/NetExec) | Network service exploitation tool (successor to CrackMapExec) | BSD-2-Clause | Active |
+| [GhostPack/Rubeus](https://github.com/GhostPack/Rubeus) | Kerberos abuse toolkit (C#) | See LICENSE | Active |
+| [GhostPack/SharpUp](https://github.com/GhostPack/SharpUp) | C# port of PowerUp privilege-escalation checks | See LICENSE | Last pushed 2024-02; verify behavior on current Windows |
+| [SpiderLabs/Responder](https://github.com/SpiderLabs/Responder) | LLMNR, NBT-NS, and mDNS poisoner | GPL-3.0 | **Archived** (last pushed 2020). Reference only |
+
+## Network and reconnaissance
+
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [nmap/nmap](https://github.com/nmap/nmap) | Network discovery and security auditing | See LICENSE | Active |
 
 ## Privilege escalation and post-exploitation
 
-| Project | What it is | Notes |
-|---|---|---|
-| [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | linPEAS / winPEAS privilege-escalation checks | Actively maintained |
-| [DominicBreuker/pspy](https://github.com/DominicBreuker/pspy) | Monitor Linux processes without root | Last pushed 2026-03 |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [peass-ng/PEASS-ng](https://github.com/peass-ng/PEASS-ng) | linPEAS and winPEAS privilege-escalation checks | See LICENSE | Active |
+| [DominicBreuker/pspy](https://github.com/DominicBreuker/pspy) | Monitor Linux processes without root | GPL-3.0 | Last pushed 2026-03 |
 
 ## Living off the land references
 
-| Project | What it is | Notes |
-|---|---|---|
-| [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | Windows binaries and scripts that can be abused | Actively maintained |
-| [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io) | Unix binaries that can bypass local restrictions | Reference data |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [LOLBAS-Project/LOLBAS](https://github.com/LOLBAS-Project/LOLBAS) | Windows binaries and scripts that can be abused | GPL-3.0 | Active |
+| [GTFOBins/GTFOBins.github.io](https://github.com/GTFOBins/GTFOBins.github.io) | Unix binaries that can be abused to bypass local restrictions | GPL-3.0 | Active |
 
 ## Web application testing
 
-| Project | What it is | Notes |
-|---|---|---|
-| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Payload and bypass reference for web/app testing | MIT, very widely used |
-| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection detection and exploitation | Use only on authorized targets |
-| [ffuf/ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer | MIT |
-| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | YAML-template vulnerability scanner | MIT, actively maintained |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [OWASP/wstg](https://github.com/OWASP/wstg) | OWASP Web Security Testing Guide | CC-BY-SA-4.0 | Active |
+| [swisskyrepo/PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | Payload and bypass reference for web and application testing | MIT | Active |
+| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | Automatic SQL injection detection and exploitation | See LICENSE | Active |
+| [ffuf/ffuf](https://github.com/ffuf/ffuf) | Fast web fuzzer | MIT | Active |
+| [projectdiscovery/nuclei](https://github.com/projectdiscovery/nuclei) | YAML-template vulnerability scanner | MIT | Active |
 
 ## Wordlists and knowledge bases
 
-| Project | What it is | Notes |
-|---|---|---|
-| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | Wordlists for fuzzing, credentials, and more | MIT |
-| [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) | Pentesting techniques wiki | Reference |
+| Project | What it is | License | Status |
+|---|---|---|---|
+| [danielmiessler/SecLists](https://github.com/danielmiessler/SecLists) | Wordlists for fuzzing, credentials, and more | MIT | Active |
+| [HackTricks-wiki/hacktricks](https://github.com/HackTricks-wiki/hacktricks) | Pentesting techniques wiki | No license file; reference only | Active |
 
-## Newer AI pentest agents (evaluate before relying on them)
+## A note on AI pentest agents
 
-| Project | What it is | Notes |
-|---|---|---|
-| [xalgorix/xalgorix](https://github.com/xalgorix/xalgorix) | Open-source AI pentest agent | ~1.6k stars, recently active. Newer project; review the code and test in a lab before use |
+Many AI penetration-testing agents are published on GitHub. Most are new, have few stars, and make broad autonomy or "bypass everything" claims, so none are listed here yet. If you evaluate one, run it only in an isolated lab against intentionally vulnerable targets. [Nua-org/nua-bench](https://github.com/Nua-org/nua-bench) is a benchmark you can use to measure agent behavior.
 
-Most AI pentest agents on GitHub are new, have few stars, and make broad security claims. We don't list them until they have a track record. Benchmarks such as [Nua-org/nua-bench](https://github.com/Nua-org/nua-bench) are useful for evaluating any agent you're considering.
+## License
 
-## Contributing
-
-Open an issue or PR with a proposed project. Each entry needs:
-- A link to the upstream repo
-- A one-line description
-- Its license and last-push date
-- Why it's established (stars, maintainers, or known use)
-
-Entries are removed if the project is archived, abandoned, or found to contain malware or backdoors.
+The contents of this index (descriptions, categorization, and structure) are released under [CC0 1.0](LICENSE). Linked projects keep their own licenses.
