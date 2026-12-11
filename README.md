@@ -2,9 +2,34 @@
 
 [![Stars](https://img.shields.io/github/stars/abdulbaset-ks/the-red-side?style=social)](https://github.com/abdulbaset-ks/the-red-side) [![License: CC0-1.0](https://img.shields.io/github/license/abdulbaset-ks/the-red-side)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/abdulbaset-ks/the-red-side)](https://github.com/abdulbaset-ks/the-red-side/commits/main)
 
+![The Red Side: curated red team tooling, mapped by attack phase](docs/assets/social-preview.png)
+
 A curated index of established red team tooling, with archived and stale projects marked as such: reconnaissance, web and application testing, exploitation, Active Directory, credential attacks, pivoting, cloud and Kubernetes, mobile and reverse engineering, command and control, reporting, and detection validation.
 
 Every entry links to the upstream project. This repo does not host, fork, or redistribute any tool. Each project's license and terms apply to that project.
+
+## Contents
+
+- [Inclusion criteria](#inclusion-criteria)
+- [Start here](#start-here)
+- [Read first: authorization and ethics](#read-first-authorization-and-ethics)
+- [Adversary emulation and C2 frameworks](#adversary-emulation-and-c2-frameworks)
+- [Atomic testing and detection mapping](#atomic-testing-and-detection-mapping)
+- [Reconnaissance and attack surface](#reconnaissance-and-attack-surface)
+- [Active Directory and Windows](#active-directory-and-windows)
+- [Credentials and password attacks](#credentials-and-password-attacks)
+- [Privilege escalation and post-exploitation](#privilege-escalation-and-post-exploitation)
+- [Pivoting and tunneling](#pivoting-and-tunneling)
+- [Cloud and Kubernetes](#cloud-and-kubernetes)
+- [Living off the land references](#living-off-the-land-references)
+- [Web application testing](#web-application-testing)
+- [Wireless](#wireless)
+- [Mobile and reverse engineering](#mobile-and-reverse-engineering)
+- [Reporting and engagement management](#reporting-and-engagement-management)
+- [Wordlists and knowledge bases](#wordlists-and-knowledge-bases)
+- [Practice environments](#practice-environments)
+- [A note on AI pentest agents](#a-note-on-ai-pentest-agents)
+- [License](#license)
 
 ## Inclusion criteria
 
