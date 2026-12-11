@@ -1,5 +1,7 @@
 # The Red Side
 
+[![Stars](https://img.shields.io/github/stars/abdulbaset-ks/the-red-side?style=social)](https://github.com/abdulbaset-ks/the-red-side) [![License: CC0-1.0](https://img.shields.io/github/license/abdulbaset-ks/the-red-side)](LICENSE) [![Last commit](https://img.shields.io/github/last-commit/abdulbaset-ks/the-red-side)](https://github.com/abdulbaset-ks/the-red-side/commits/main)
+
 A curated index of established red team tooling, with archived and stale projects marked as such: reconnaissance, web and application testing, exploitation, Active Directory, credential attacks, pivoting, cloud and Kubernetes, mobile and reverse engineering, command and control, reporting, and detection validation.
 
 Every entry links to the upstream project. This repo does not host, fork, or redistribute any tool. Each project's license and terms apply to that project.
