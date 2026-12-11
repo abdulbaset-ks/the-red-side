@@ -61,6 +61,9 @@ The phases follow [MITRE ATT&CK](https://attack.mitre.org) tactics, grouped the 
 | [Empire](https://github.com/BC-SECURITY/Empire) | | | | ○ | | ○ | ● | | | | | |
 | [Sliver](https://github.com/BishopFox/sliver) | | | | | | ○ | ● | | | | | |
 | [Mythic](https://github.com/its-a-feature/Mythic) | | | | | | ○ | ● | | | | | |
+| [Merlin](https://github.com/Ne0nd0g/merlin) | | | | | | ○ | ● | | | | | |
+| [PoshC2](https://github.com/nettitude/PoshC2) | | | | | | ○ | ● | | | | | |
+| [AdaptixC2](https://github.com/Adaptix-Framework/AdaptixC2) | | | | | | ○ | ● | | | | | |
 | [MailSniper](https://github.com/dafthack/MailSniper) | | | | | | | ● | | | | | |
 | [Ligolo-ng](https://github.com/nicocha30/ligolo-ng) | | | | | | ● | ○ | | | | | |
 | [Chisel](https://github.com/jpillora/chisel) | | | | | | ● | ○ | | | | | |
@@ -201,7 +204,7 @@ ATT&CK: [Lateral Movement (TA0008)](https://attack.mitre.org/tactics/TA0008/)
 - **Ligolo-ng**: tunnels and pivots through a compromised host using a TUN interface.
 - **Chisel**: TCP and UDP tunnels over HTTP, for reaching networks behind a pivot host.
 - **proxychains-ng** (○): routes a tool's TCP connections through a SOCKS or HTTP proxy.
-- **Empire** (○), **Sliver** (○), **Mythic** (○): include pivoting and movement between agents.
+- **Empire** (○), **Sliver** (○), **Mythic** (○), **Merlin** (○), **PoshC2** (○), **AdaptixC2** (○): include pivoting and movement between agents.
 - **BloodHound** (○): plans which hosts to move through.
 - **Peirates** (○): Kubernetes movement between pods and nodes, within the cluster you're authorized to test.
 
@@ -214,6 +217,9 @@ ATT&CK: [Execution (TA0002)](https://attack.mitre.org/tactics/TA0002/) and [Comm
 - **Sliver**: command-and-control framework for adversary emulation, with implants, sessions, and listeners.
 - **Empire**: post-exploitation framework with agents and modules.
 - **Mythic**: a collaborative red team C2 framework with agents for multiple platforms.
+- **Merlin**: a cross-platform C2 server and agent that communicates over HTTP/2, written in Go.
+- **PoshC2**: a proxy-aware C2 framework for post-exploitation and lateral movement.
+- **AdaptixC2**: an extensible post-exploitation and adversary emulation framework for authorized testing, with a Go server and a cross-platform Qt client.
 - **MailSniper**: searches Exchange mailboxes during authorized post-compromise testing. Search only the mailboxes in scope, and log every search.
 - **Metasploit** (○): post-exploitation modules.
 - **Ligolo-ng** (○), **Chisel** (○): tunnels that also carry post-exploitation traffic.
