@@ -13,6 +13,22 @@ An entry is listed only if it:
 - Is documented as an authorized-use or research tool, and does not advertise evasion of security controls as its main feature
 - Has a track record of use in the security community (stars, maintainers, or published research)
 
+## Start here
+
+New to red teaming? Read the [learning path](docs/learning-path.md), then build a [practice lab](docs/labs.md).
+
+Working on an engagement? These templates and guides cover the parts of the job that tools don't:
+
+| Guide | Use it for |
+|---|---|
+| [Pre-engagement checklist](docs/engagement/pre-engagement-checklist.md) | Everything to confirm before the first test |
+| [Rules of engagement template](docs/engagement/rules-of-engagement-template.md) | Defining scope, permitted activity, and stop conditions |
+| [Finding template](docs/reporting/finding-template.md) | Writing reproducible findings with CVSS and remediation |
+| [Report outline](docs/reporting/report-outline.md) | Structuring an executive summary, findings, and detection observations |
+| [Purple team workflow](docs/purple-team-workflow.md) | Using a test to check whether detections actually fire |
+| [Operator OPSEC](docs/operator-opsec.md) | Protecting client data, credentials, and your own machines |
+| [Glossary](docs/glossary.md) | Terms used across the repo and in the field |
+
 See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a problem.
 
 ## Read first: authorization and ethics

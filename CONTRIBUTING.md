@@ -14,6 +14,18 @@ Open an issue or pull request that adds one row to the appropriate table in `REA
 
 Entries are removed if the project is archived without a successor, abandoned, found to contain malware or unauthorized backdoors, or changed to a closed or incompatible license.
 
+## Checking links
+
+Run the link checker before you open a PR. It checks every link in the Markdown files:
+
+```sh
+tools/check-links.sh
+```
+
+## Suggesting a guide or template
+
+Guides and templates belong in `docs/`. Keep them practical and specific, and keep them focused on authorized testing, defense, and learning. Guides that explain how to evade detection, or how to attack systems you don't own, are out of scope.
+
 ## Reporting a problem
 
 Open an issue for:
