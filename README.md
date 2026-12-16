@@ -96,6 +96,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) to propose an addition or report a proble
 | [projectdiscovery/httpx](https://github.com/projectdiscovery/httpx) | HTTP probing: status, titles, and technologies across many hosts | MIT | Active |
 | [projectdiscovery/naabu](https://github.com/projectdiscovery/naabu) | Fast port scanner | MIT | Active |
 | [bee-san/RustScan](https://github.com/bee-san/RustScan) | Fast port scanner that can pass open ports to nmap | GPL-3.0 | Active |
+| [zmap/zmap](https://github.com/zmap/zmap) | Single-packet scanner for one port across very large address ranges | Apache-2.0 | Active |
 | [owasp-amass/amass](https://github.com/owasp-amass/amass) | Attack surface mapping and asset discovery | [See LICENSE](https://github.com/owasp-amass/amass/blob/HEAD/LICENSE) | Active |
 | [laramies/theHarvester](https://github.com/laramies/theHarvester) | OSINT: emails, subdomains, and names from public sources | GPL-2.0 | Active |
 | [sherlock-project/sherlock](https://github.com/sherlock-project/sherlock) | Finds usernames across social networks | MIT | Active |

@@ -23,6 +23,7 @@ The phases follow [MITRE ATT&CK](https://attack.mitre.org) tactics, grouped the 
 | [Sherlock](https://github.com/sherlock-project/sherlock) | ● | | | | | | | | | | | |
 | [SpiderFoot](https://github.com/smicallef/spiderfoot) | ● | | | | | | | | | | | |
 | [RustScan](https://github.com/bee-san/RustScan) | ● | | | | | | | | | | | |
+| [ZMap](https://github.com/zmap/zmap) | ● | | | | | | | | | | | |
 | [BloodHound.py](https://github.com/dirkjanm/BloodHound.py) | ● | | | | ○ | | | | | | | |
 | [Snaffler](https://github.com/SnaffCon/Snaffler) | ○ | | | | ○ | | | | | | | |
 | [aircrack-ng](https://github.com/aircrack-ng/aircrack-ng) | ○ | | | | ● | | | | | | | |
@@ -101,6 +102,7 @@ ATT&CK: [Reconnaissance (TA0043)](https://attack.mitre.org/tactics/TA0043/) and 
 - **httpx**: probes many hosts for status, titles, and technologies, so you can see which ones respond.
 - **naabu**: fast port scanning. Use it to narrow targets before a detailed nmap scan.
 - **RustScan**: fast port scanner that can pass open ports to nmap.
+- **ZMap**: sends one probe per address to find which hosts in a large range answer on a port. Scan only ranges your rules of engagement cover, use its blocklist, and pass the hits to nmap.
 - **katana** (○): crawls a site to map its endpoints. See Web and application testing.
 - **Amass**: maps an organization's attack surface and assets.
 - **theHarvester**: collects emails, subdomains, and names from public sources.
